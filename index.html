@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chiclanacentrostay | Apartamento en Chiclana</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #222;
+            background: #f8f7f4;
+        }
+
+        header {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            padding: 25px 7%;
+            color: white;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 80vh;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+
+            background:
+                linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+                url("https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2000&q=80");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background: white;
+            color: #222;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 25px;
+        }
+
+        .section h2 {
+            font-size: 34px;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .feature {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,.06);
+        }
+
+        .feature-icon {
+            font-size: 35px;
+        }
+
+        .feature h3 {
+            margin-bottom: 5px;
+        }
+
+        .booking {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,.08);
+        }
+
+        .booking-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .reserve-button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 16px;
+            border: none;
+            border-radius: 30px;
+            background: #222;
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        @media (max-width: 700px) {
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .booking-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Chiclanacentrostay</div>
+</header>
+
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Chiclanacentrostay</h1>
+
+        <p>
+            Tu alojamiento en el corazón de Chiclana de la Frontera
+        </p>
+
+        <a href="#reserva" class="button">
+            Comprobar disponibilidad
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="section">
+
+    <h2>Bienvenido a Chiclanacentrostay</h2>
+
+    <p class="intro">
+
+        Disfruta de una estancia cómoda en pleno centro de
+        Chiclana de la Frontera, con todo lo que necesitas
+        para disfrutar de Cádiz y sus maravillosas playas.
+
+    </p>
+
+</section>
+
+
+<section class="section">
+
+    <h2>Todo lo que necesitas</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <div class="feature-icon">🛏️</div>
+            <h3>Habitaciones</h3>
+            <p>Espacio cómodo para disfrutar de tu estancia.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">📍</div>
+            <h3>Ubicación céntrica</h3>
+            <p>En pleno centro de Chiclana.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🏖️</div>
+            <h3>Cerca de la playa</h3>
+            <p>Descubre las playas de la Costa de la Luz.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">❄️</div>
+            <h3>Aire acondicionado</h3>
+            <p>Disfruta de una temperatura agradable.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">📶</div>
+            <h3>WiFi</h3>
+            <p>Conexión para que estés siempre conectado.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🏠</div>
+            <h3>Tu casa en Cádiz</h3>
+            <p>Un espacio pensado para disfrutar.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section" id="reserva">
+
+    <h2>Reserva tu estancia</h2>
+
+    <div class="booking">
+
+        <div class="booking-grid">
+
+            <div>
+                <label>Entrada</label>
+                <input type="date">
+            </div>
+
+            <div>
+                <label>Salida</label>
+                <input type="date">
+            </div>
+
+            <div>
+                <label>Huéspedes</label>
+
+                <select>
+                    <option>1 huésped</option>
+                    <option>2 huéspedes</option>
+                    <option>3 huéspedes</option>
+                    <option>4 huéspedes</option>
+                    <option>5 huéspedes</option>
+                    <option>6 huéspedes</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <button class="reserve-button">
+            Comprobar disponibilidad
+        </button>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 Chiclanacentrostay</p>
+
+    <p>Chiclana de la Frontera · Cádiz</p>
+
+</footer>
+
+</body>
+</html>
