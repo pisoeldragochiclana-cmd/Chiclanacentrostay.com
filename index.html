@@ -1,34 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
 
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Chiclanacentrostay | Apartamento en Chiclana</title>
+<title>Chiclanacentrostay | Apartamento turístico en Chiclana</title>
 
-<meta name="description" content="Chiclanacentrostay. Apartamento turístico para hasta 4 personas en el centro de Chiclana de la Frontera, Cádiz. 2 dormitorios, terraza, balcón, WiFi y aire acondicionado.">
+<meta name="description"
+content="Chiclanacentrostay. Apartamento turístico para 4 personas en el centro de Chiclana de la Frontera. 2 dormitorios, terraza, balcón, WiFi y aire acondicionado.">
 
 <style>
-
-/* =========================================================
-   CHICLANACENTROSTAY 2.0
-   MODERNO · CÁLIDO · PROFESIONAL
-========================================================= */
-
-:root{
-    --navy:#173c4b;
-    --navy-dark:#102d38;
-    --sand:#f3ede4;
-    --cream:#faf8f4;
-    --terracotta:#b86b53;
-    --gold:#c9a66b;
-    --text:#28363c;
-    --muted:#68767c;
-    --white:#ffffff;
-    --border:#e7e0d6;
-    --shadow:0 18px 50px rgba(22,55,68,.10);
-}
 
 *{
     box-sizing:border-box;
@@ -41,1216 +25,707 @@ html{
 }
 
 body{
-    font-family:
-        Inter,
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Arial,
-        sans-serif;
-    color:var(--text);
-    background:var(--cream);
-    line-height:1.65;
+    font-family:Arial,Helvetica,sans-serif;
+    color:#222;
+    background:#faf8f4;
+    line-height:1.6;
 }
 
-img{
-    max-width:100%;
-    display:block;
-}
+/* =========================
+   HEADER
+========================= */
 
-a{
-    text-decoration:none;
-    color:inherit;
-}
-
-button,
-input,
-select{
-    font:inherit;
-}
-
-
-/* =========================================================
-   NAVBAR
-========================================================= */
-
-.navbar{
+header{
     position:fixed;
     top:0;
     left:0;
-    right:0;
+    width:100%;
     z-index:1000;
-
-    transition:.3s;
-
-    color:white;
-}
-
-.navbar.scrolled{
-    background:rgba(255,255,255,.96);
-    color:var(--navy);
-
-    box-shadow:0 5px 25px rgba(0,0,0,.08);
-
+    background:rgba(20,20,20,.88);
     backdrop-filter:blur(12px);
-}
-
-.nav-container{
-    width:min(1180px,92%);
-    margin:auto;
-
-    height:78px;
-
+    color:white;
+    padding:17px 6%;
     display:flex;
     justify-content:space-between;
     align-items:center;
 }
 
 .logo{
-    font-family:Georgia,serif;
-    font-size:1.35rem;
+    font-size:22px;
     font-weight:bold;
-    letter-spacing:.02em;
+    letter-spacing:.3px;
 }
 
-.nav-links{
-    display:flex;
-    gap:28px;
-
-    font-size:.88rem;
-    font-weight:600;
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:22px;
+    font-weight:bold;
 }
 
-.nav-links a{
-    transition:.2s;
+nav a:hover{
+    color:#d9b87c;
 }
 
-.nav-links a:hover{
-    opacity:.65;
-}
-
-.nav-reserve{
-    padding:10px 18px;
-    border-radius:30px;
-
-    background:white;
-    color:var(--navy)!important;
-}
-
-.navbar.scrolled .nav-reserve{
-    background:var(--navy);
-    color:white!important;
-}
-
-
-/* =========================================================
+/* =========================
    HERO
-========================================================= */
+========================= */
 
 .hero{
 
     min-height:100vh;
 
-    position:relative;
+    background:
+    linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.52)
+    ),
+    url("IMG-20260530-WA0003.jpg")
+    center/cover;
 
     display:flex;
-    align-items:center;
-
-    overflow:hidden;
-
-    background-image:
-        linear-gradient(
-            90deg,
-            rgba(10,35,44,.70) 0%,
-            rgba(10,35,44,.36) 45%,
-            rgba(10,35,44,.05) 100%
-        ),
-        url("20240811_204447.jpg");
-
-    background-size:cover;
-    background-position:center;
-}
-
-.hero-inner{
-
-    width:min(1180px,92%);
-    margin:auto;
-
-    padding-top:80px;
-
-    display:grid;
-    grid-template-columns:1fr 420px;
-
-    gap:70px;
-
-    align-items:center;
-}
-
-.hero-copy{
-    color:white;
-}
-
-.hero-eyebrow{
-
-    display:inline-flex;
-
-    align-items:center;
-
-    gap:10px;
-
-    font-size:.75rem;
-
-    letter-spacing:.17em;
-
-    text-transform:uppercase;
-
-    font-weight:700;
-
-    margin-bottom:22px;
-}
-
-.hero-eyebrow::before{
-
-    content:"";
-
-    width:35px;
-    height:1px;
-
-    background:rgba(255,255,255,.8);
-}
-
-.hero h1{
-
-    font-family:Georgia,serif;
-
-    font-weight:400;
-
-    font-size:
-        clamp(
-            3.4rem,
-            7vw,
-            6.7rem
-        );
-
-    line-height:.92;
-
-    letter-spacing:-.035em;
-
-    max-width:760px;
-
-    margin-bottom:25px;
-}
-
-.hero-subtitle{
-
-    max-width:600px;
-
-    font-size:1.15rem;
-
-    color:rgba(255,255,255,.92);
-
-    margin-bottom:30px;
-}
-
-.hero-buttons{
-
-    display:flex;
-
-    gap:12px;
-
-    flex-wrap:wrap;
-}
-
-.btn{
-
-    display:inline-flex;
-
     align-items:center;
     justify-content:center;
 
-    gap:9px;
-
-    padding:14px 23px;
-
-    border-radius:999px;
-
-    font-weight:700;
-
-    cursor:pointer;
-
-    transition:.25s;
-
-    border:none;
-}
-
-.btn-light{
-
-    background:white;
-
-    color:var(--navy);
-}
-
-.btn-light:hover{
-
-    transform:translateY(-3px);
-
-    box-shadow:
-        0 12px 30px rgba(0,0,0,.18);
-}
-
-.btn-outline{
-
-    border:1px solid rgba(255,255,255,.65);
+    text-align:center;
 
     color:white;
 
-    background:rgba(255,255,255,.08);
-
-    backdrop-filter:blur(5px);
+    padding:120px 20px 60px;
 }
 
-.btn-outline:hover{
+.hero-content{
+    max-width:950px;
+}
 
+.hero h1{
+    font-size:clamp(45px,8vw,85px);
+    margin-bottom:15px;
+    letter-spacing:-2px;
+}
+
+.hero p{
+    font-size:clamp(20px,3vw,30px);
+    margin-bottom:35px;
+}
+
+.button{
+    display:inline-block;
     background:white;
-
-    color:var(--navy);
+    color:#222;
+    padding:15px 30px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+    border:none;
+    cursor:pointer;
 }
 
-
-/* =========================================================
-   HERO CARD
-========================================================= */
-
-.hero-card{
-
-    background:rgba(255,255,255,.94);
-
-    border-radius:26px;
-
-    padding:30px;
-
-    box-shadow:
-        0 25px 70px rgba(0,0,0,.20);
-
-    backdrop-filter:blur(10px);
+.button:hover{
+    transform:translateY(-3px);
+    background:#d9b87c;
 }
 
-.hero-card-image{
-
-    height:190px;
-
-    border-radius:18px;
-
-    overflow:hidden;
-
-    margin-bottom:23px;
-}
-
-.hero-card-image img{
-
-    width:100%;
-    height:100%;
-
-    object-fit:cover;
-}
-
-.hero-card h2{
-
-    font-family:Georgia,serif;
-
-    font-size:1.75rem;
-
-    font-weight:500;
-
-    color:var(--navy);
-
-    margin-bottom:8px;
-}
-
-.hero-card p{
-
-    color:var(--muted);
-
-    font-size:.92rem;
-
-    margin-bottom:20px;
-}
-
-.quick-info{
-
-    display:grid;
-
-    grid-template-columns:1fr 1fr;
-
-    gap:10px;
-
-    margin-bottom:22px;
-}
-
-.quick-info div{
-
-    padding:12px;
-
-    border:1px solid var(--border);
-
-    border-radius:12px;
-
-    font-size:.83rem;
-
-    background:#fff;
-}
-
-.quick-info strong{
-
-    display:block;
-
-    color:var(--navy);
-
-    font-size:.9rem;
-
-}
-
-.quick-info span{
-
-    color:var(--muted);
-}
-
-
-/* =========================================================
-   SECTIONS
-========================================================= */
+/* =========================
+   SECCIONES
+========================= */
 
 section{
-    padding:105px 0;
-}
-
-.container{
-
-    width:min(1180px,92%);
-
-    margin:auto;
-}
-
-.eyebrow{
-
-    display:block;
-
-    text-transform:uppercase;
-
-    letter-spacing:.16em;
-
-    font-size:.74rem;
-
-    font-weight:800;
-
-    color:var(--terracotta);
-
-    margin-bottom:10px;
+    padding:90px 7%;
 }
 
 .section-title{
-
-    font-family:Georgia,serif;
-
-    color:var(--navy);
-
-    font-size:
-        clamp(
-            2.4rem,
-            4vw,
-            4rem
-        );
-
-    line-height:1.05;
-
-    font-weight:400;
-
-    letter-spacing:-.02em;
-
-    margin-bottom:20px;
+    text-align:center;
+    font-size:38px;
+    margin-bottom:45px;
 }
 
-.section-intro{
-
-    max-width:700px;
-
-    color:var(--muted);
-
-    font-size:1.05rem;
+.intro{
+    max-width:950px;
+    margin:auto;
+    text-align:center;
+    font-size:19px;
 }
 
+/* =========================
+   INFORMACIÓN
+========================= */
 
-/* =========================================================
-   INTRO
-========================================================= */
-
-.intro-section{
-    background:var(--cream);
-}
-
-.intro-grid{
+.info{
 
     display:grid;
 
     grid-template-columns:
-        1.05fr
-        .95fr;
+    repeat(auto-fit,minmax(200px,1fr));
 
-    gap:80px;
+    gap:18px;
 
-    align-items:center;
+    margin-top:40px;
 }
 
-.intro-text p{
-
-    color:var(--muted);
-
-    font-size:1.04rem;
-
-    margin-bottom:17px;
-}
-
-.intro-box{
+.info div{
 
     background:white;
 
-    padding:42px;
+    padding:22px;
 
-    border-radius:25px;
+    border-radius:14px;
 
-    box-shadow:var(--shadow);
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.06);
+
 }
 
-.intro-box-number{
-
-    font-family:Georgia,serif;
-
-    font-size:4rem;
-
-    line-height:1;
-
-    color:var(--terracotta);
-
-    margin-bottom:10px;
-}
-
-.intro-box h3{
-
-    font-family:Georgia,serif;
-
-    font-size:1.7rem;
-
-    color:var(--navy);
-
-    font-weight:500;
-
-    margin-bottom:12px;
-}
-
-.intro-box p{
-
-    color:var(--muted);
-}
-
-
-/* =========================================================
+/* =========================
    FEATURES
-========================================================= */
-
-.features-section{
-    padding-top:0;
-}
+========================= */
 
 .features{
 
     display:grid;
 
     grid-template-columns:
-        repeat(4,1fr);
+    repeat(auto-fit,minmax(200px,1fr));
 
-    gap:16px;
+    gap:20px;
+
+    max-width:1100px;
+
+    margin:45px auto 0;
 }
 
 .feature{
 
     background:white;
 
-    padding:28px 22px;
+    padding:30px 20px;
 
-    border-radius:18px;
+    text-align:center;
 
-    border:1px solid var(--border);
+    border-radius:15px;
 
-    transition:.25s;
-}
+    box-shadow:
+    0 5px 25px rgba(0,0,0,.07);
 
-.feature:hover{
-
-    transform:translateY(-5px);
-
-    box-shadow:var(--shadow);
 }
 
 .feature-icon{
-
-    font-size:1.65rem;
-
-    margin-bottom:12px;
-}
-
-.feature h3{
-
-    color:var(--navy);
-
-    font-size:1rem;
-
-    margin-bottom:5px;
-}
-
-.feature p{
-
-    color:var(--muted);
-
-    font-size:.88rem;
-}
-
-
-/* =========================================================
-   GALLERY
-========================================================= */
-
-.gallery-section{
-
-    background:white;
-}
-
-.gallery-header{
-
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:flex-end;
-
-    gap:30px;
-
-    margin-bottom:35px;
-}
-
-.gallery-grid{
-
-    display:grid;
-
-    grid-template-columns:
-        repeat(12,1fr);
-
-    grid-auto-rows:190px;
-
-    gap:14px;
-}
-
-.gallery-item{
-
-    position:relative;
-
-    overflow:hidden;
-
-    border-radius:18px;
-
-    cursor:pointer;
-
-    background:#ddd;
-}
-
-.gallery-item img{
-
-    width:100%;
-    height:100%;
-
-    object-fit:cover;
-
-    transition:
-        transform .55s,
-        filter .35s;
-}
-
-.gallery-item:hover img{
-
-    transform:scale(1.06);
-
-    filter:brightness(.9);
-}
-
-.g1{
-
-    grid-column:span 6;
-
-    grid-row:span 2;
-}
-
-.g2{
-
-    grid-column:span 3;
-}
-
-.g3{
-
-    grid-column:span 3;
-}
-
-.g4{
-
-    grid-column:span 3;
-}
-
-.g5{
-
-    grid-column:span 3;
-}
-
-.g6{
-
-    grid-column:span 6;
-}
-
-.g7{
-
-    grid-column:span 6;
-}
-
-
-/* =========================================================
-   CHICLANA / LA BARROSA
-========================================================= */
-
-.destination{
-
-    background:var(--sand);
-}
-
-.destination-grid{
-
-    display:grid;
-
-    grid-template-columns:
-        1fr
-        1fr;
-
-    gap:70px;
-
-    align-items:center;
-}
-
-.destination-photo{
-
-    height:600px;
-
-    border-radius:28px;
-
-    overflow:hidden;
-
-    box-shadow:var(--shadow);
-}
-
-.destination-photo img{
-
-    width:100%;
-    height:100%;
-
-    object-fit:cover;
-}
-
-.destination-copy p{
-
-    color:var(--muted);
-
-    font-size:1.05rem;
-
-    margin-bottom:18px;
-}
-
-.destination-list{
-
-    list-style:none;
-
-    margin-top:30px;
-}
-
-.destination-list li{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:12px;
-
-    padding:13px 0;
-
-    border-bottom:1px solid rgba(23,60,75,.12);
-
-    color:var(--navy);
-
-    font-weight:600;
-}
-
-.destination-list span{
-
-    width:31px;
-    height:31px;
-
-    display:flex;
-
-    align-items:center;
-    justify-content:center;
-
-    background:white;
-
-    border-radius:50%;
-
-    font-size:.9rem;
-}
-
-
-/* =========================================================
-   APARTMENT DETAILS
-========================================================= */
-
-.details{
-
-    display:grid;
-
-    grid-template-columns:
-        .9fr
-        1.1fr;
-
-    gap:70px;
-
-    align-items:center;
-}
-
-.details-card{
-
-    background:var(--navy);
-
-    color:white;
-
-    padding:50px;
-
-    border-radius:28px;
-
-    box-shadow:var(--shadow);
-}
-
-.details-card h3{
-
-    font-family:Georgia,serif;
-
-    font-size:2rem;
-
-    font-weight:400;
-
-    margin-bottom:20px;
-}
-
-.details-card p{
-
-    color:#d8e2e5;
-}
-
-.details-list{
-
-    margin-top:25px;
-
-    display:grid;
-
-    grid-template-columns:1fr 1fr;
-
-    gap:12px;
-}
-
-.details-list div{
-
-    padding:13px 0;
-
-    border-bottom:1px solid rgba(255,255,255,.14);
-
-    font-size:.9rem;
-}
-
-.details-text p{
-
-    color:var(--muted);
-
-    margin-bottom:18px;
-}
-
-
-/* =========================================================
-   RESERVA
-========================================================= */
-
-.booking-section{
-
-    background:var(--cream);
-}
-
-.booking-box{
-
-    background:white;
-
-    border-radius:30px;
-
-    padding:55px;
-
-    box-shadow:var(--shadow);
-
-    display:grid;
-
-    grid-template-columns:
-        1fr
-        .75fr;
-
-    gap:60px;
-
-    align-items:center;
-}
-
-.booking-copy h2{
-
-    font-family:Georgia,serif;
-
-    font-weight:400;
-
-    color:var(--navy);
-
-    font-size:3rem;
-
-    line-height:1.05;
-
-    margin-bottom:18px;
-}
-
-.booking-copy p{
-
-    color:var(--muted);
-
-    margin-bottom:20px;
-}
-
-.booking-email{
-
-    display:inline-flex;
-
-    padding:12px 18px;
-
-    background:var(--sand);
-
-    border-radius:12px;
-
-    color:var(--navy);
-
-    font-weight:600;
-
-    font-size:.9rem;
-}
-
-.booking-action{
-
-    background:var(--navy);
-
-    color:white;
-
-    border-radius:22px;
-
-    padding:35px;
-}
-
-.booking-action h3{
-
-    font-family:Georgia,serif;
-
-    font-weight:400;
-
-    font-size:1.7rem;
-
+    font-size:35px;
     margin-bottom:10px;
 }
 
-.booking-action p{
+/* =========================
+   GALERÍA
+========================= */
 
-    color:#d5e0e3;
+.gallery{
 
-    font-size:.9rem;
+    display:grid;
 
-    margin-bottom:22px;
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:18px;
+
+    max-width:1200px;
+
+    margin:auto;
+
 }
 
-.booking-action .btn{
+.gallery img{
 
     width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:.3s;
+
 }
 
+.gallery img:hover{
+    transform:scale(1.02);
+}
 
-/* =========================================================
-   FOOTER
-========================================================= */
+/* =========================
+   PRECIOS
+========================= */
 
-footer{
+.prices{
 
-    background:var(--navy-dark);
+    max-width:1000px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(270px,1fr));
+
+    gap:25px;
+
+}
+
+.price-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.08);
+
+}
+
+.price-card h3{
+    font-size:23px;
+    margin-bottom:12px;
+}
+
+.price{
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    margin:15px 0;
+
+}
+
+/* =========================
+   ECLIPSE
+========================= */
+
+.eclipse{
+
+    background:
+
+    linear-gradient(
+        rgba(8,8,20,.90),
+        rgba(8,8,20,.94)
+    ),
+
+    url("https://images.unsplash.com/photo-1532693322450-2cb5c511067d?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
 
     color:white;
 
-    padding:45px 0;
 }
 
-.footer-inner{
+.eclipse-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+
+    border:
+    1px solid rgba(255,255,255,.3);
+
+    padding:50px 30px;
+
+    border-radius:20px;
+
+}
+
+.eclipse-box h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.eclipse-price{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+    color:#e7c77d;
+
+    margin:20px 0;
+
+}
+
+.eclipse-pack{
+
+    margin:30px auto;
+
+    max-width:600px;
+
+    padding:25px;
+
+    border:
+    1px solid rgba(255,255,255,.3);
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.07);
+
+}
+
+.eclipse-pack-price{
+
+    font-size:42px;
+
+    font-weight:bold;
+
+    color:#e7c77d;
+
+    margin:10px 0;
+
+}
+
+/* =========================
+   RESERVAS
+========================= */
+
+.booking{
+
+    max-width:950px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 30px rgba(0,0,0,.08);
+
+}
+
+.booking-form{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+.form-group{
 
     display:flex;
 
-    justify-content:space-between;
+    flex-direction:column;
 
-    align-items:center;
-
-    gap:30px;
 }
 
-.footer-logo{
+.form-group.full{
+    grid-column:1/-1;
+}
 
-    font-family:Georgia,serif;
+label{
 
-    font-size:1.3rem;
+    font-weight:bold;
 
     margin-bottom:7px;
+
 }
 
-.footer-contact{
+input,
+select,
+textarea{
 
-    color:#cbd9dd;
+    padding:13px;
 
-    font-size:.9rem;
+    border:
+    1px solid #ccc;
+
+    border-radius:9px;
+
+    font-size:16px;
+
+    font-family:inherit;
+
 }
 
-.footer-right{
+textarea{
 
-    color:#9db0b5;
+    min-height:100px;
 
-    font-size:.8rem;
+    resize:vertical;
+
 }
 
+/* =========================
+   RESULTADO
+========================= */
 
-/* =========================================================
-   LIGHTBOX
-========================================================= */
+.result{
 
-.lightbox{
+    margin-top:30px;
 
-    position:fixed;
+    padding:25px;
 
-    inset:0;
+    background:#f1eee8;
 
-    background:rgba(5,17,22,.94);
-
-    z-index:2000;
+    border-radius:14px;
 
     display:none;
 
-    align-items:center;
-
-    justify-content:center;
-
-    padding:30px;
 }
 
-.lightbox.open{
-
-    display:flex;
+.result h3{
+    margin-bottom:10px;
 }
 
-.lightbox img{
+.total{
 
-    max-width:95vw;
+    font-size:30px;
 
-    max-height:90vh;
+    font-weight:bold;
 
-    object-fit:contain;
+    margin:15px 0;
 
-    border-radius:8px;
 }
 
-.lightbox-close{
+.special-result{
 
-    position:absolute;
-
-    top:15px;
-
-    right:25px;
+    background:#151515;
 
     color:white;
 
-    font-size:3rem;
+    border-radius:15px;
 
-    cursor:pointer;
+    padding:25px;
 
-    font-weight:200;
-}
+    margin-top:20px;
 
-
-/* =========================================================
-   RESPONSIVE
-========================================================= */
-
-@media(max-width:900px){
-
-    .nav-links{
-        display:none;
-    }
-
-    .hero-inner{
-
-        grid-template-columns:1fr;
-
-        gap:30px;
-
-        padding-top:110px;
-    }
-
-    .hero{
-
-        min-height:100vh;
-
-        background-position:center;
-    }
-
-    .hero-card{
-
-        max-width:520px;
-    }
-
-    .intro-grid,
-    .destination-grid,
-    .details,
-    .booking-box{
-
-        grid-template-columns:1fr;
-
-        gap:40px;
-    }
-
-    .features{
-
-        grid-template-columns:
-            1fr 1fr;
-    }
-
-    .gallery-grid{
-
-        grid-template-columns:1fr 1fr;
-
-        grid-auto-rows:180px;
-    }
-
-    .gallery-item{
-
-        grid-column:span 1!important;
-
-        grid-row:span 1!important;
-    }
-
-    .g1{
-
-        grid-column:span 2!important;
-    }
-
-    .g6,
-    .g7{
-
-        grid-column:span 2!important;
-    }
-
-    .destination-photo{
-
-        height:450px;
-    }
-
-    .gallery-header{
-
-        display:block;
-    }
-
-    .footer-inner{
-
-        flex-direction:column;
-
-        align-items:flex-start;
-    }
+    text-align:center;
 
 }
 
-@media(max-width:550px){
+.special-result .price-special{
 
-    section{
-        padding:75px 0;
-    }
+    font-size:40px;
 
-    .hero h1{
+    color:#e7c77d;
 
-        font-size:3.45rem;
-    }
+    font-weight:bold;
 
-    .hero-subtitle{
+    margin:10px 0;
 
-        font-size:1rem;
-    }
+}
 
-    .hero-card{
+/* =========================
+   DATOS HUÉSPED
+========================= */
 
-        padding:22px;
+.guest-data{
 
-        border-radius:20px;
-    }
+    display:none;
 
-    .hero-card-image{
+    margin-top:30px;
 
-        height:150px;
-    }
+    padding-top:30px;
 
-    .features{
+    border-top:
+    1px solid #ddd;
 
-        grid-template-columns:1fr;
-    }
+}
 
-    .gallery-grid{
+.guest-data h3{
 
-        grid-auto-rows:150px;
-    }
+    margin-bottom:20px;
 
-    .intro-box,
-    .details-card,
-    .booking-box{
+    font-size:25px;
 
-        padding:30px;
-    }
+}
 
-    .booking-copy h2{
+/* =========================
+   CONDICIONES
+========================= */
 
-        font-size:2.4rem;
-    }
+.conditions{
 
-    .details-list{
+    display:none;
 
-        grid-template-columns:1fr;
-    }
+    margin-top:30px;
 
-    .destination-photo{
+    padding:25px;
 
-        height:350px;
-    }
+    background:#f8f6f1;
 
-    .footer-inner{
+    border-radius:15px;
 
-        align-items:flex-start;
-    }
+}
+
+.conditions h3{
+    margin-bottom:15px;
+}
+
+.contract{
+
+    max-height:300px;
+
+    overflow-y:auto;
+
+    background:white;
+
+    padding:20px;
+
+    border:
+    1px solid #ddd;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    margin-bottom:20px;
+
+}
+
+.checkbox{
+
+    display:flex;
+
+    gap:10px;
+
+    align-items:flex-start;
+
+    margin-top:15px;
+
+}
+
+.checkbox input{
+    margin-top:5px;
+}
+
+/* =========================
+   PAYMENT
+========================= */
+
+.payment{
+
+    display:none;
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border:
+    2px dashed #d9b87c;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+.card-icon{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+.pay-button{
+
+    background:#171717;
+
+    color:white;
+
+    margin-top:20px;
+
+}
+
+.pay-button:hover{
+
+    background:#d9b87c;
+
+    color:#222;
+
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:#171717;
+
+    color:white;
+
+    text-align:center;
+
+    padding:45px 20px;
+
+}
+
+footer strong{
+    font-size:22px;
+}
+
+/* =========================
+   MÓVIL
+========================= */
+
+@media(max-width:700px){
+
+header{
+    padding:15px 20px;
+}
+
+nav{
+    display:none;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+section{
+    padding:65px 20px;
+}
+
+.section-title{
+    font-size:31px;
+}
+
+.eclipse-box h2{
+    font-size:34px;
+}
+
+.eclipse-price{
+    font-size:38px;
+}
+
+.eclipse-pack-price{
+    font-size:34px;
+}
+
+.booking{
+    padding:25px 18px;
+}
+
+.booking-form{
+    grid-template-columns:1fr;
+}
+
+.form-group.full{
+    grid-column:auto;
+}
 
 }
 
@@ -1262,19 +737,17 @@ footer{
 <body>
 
 
-<!-- =========================================================
-     NAVBAR
-========================================================= -->
+<!-- =========================
+     HEADER
+========================= -->
 
-<nav class="navbar" id="navbar">
+<header>
 
-<div class="nav-container">
-
-<a href="#" class="logo">
+<div class="logo">
 Chiclanacentrostay
-</a>
+</div>
 
-<div class="nav-links">
+<nav>
 
 <a href="#apartamento">
 Apartamento
@@ -1284,262 +757,124 @@ Apartamento
 Galería
 </a>
 
-<a href="#destino">
-La Barrosa
+<a href="#precios">
+Precios
 </a>
 
-<a href="#reservas" class="nav-reserve">
+<a href="#eclipse">
+Eclipse 2027
+</a>
+
+<a href="#reservar">
 Reservar
 </a>
 
-</div>
-
-</div>
-
 </nav>
-
-
-
-<!-- =========================================================
-     HERO
-========================================================= -->
-
-<header class="hero">
-
-<div class="hero-inner">
-
-
-<div class="hero-copy">
-
-<div class="hero-eyebrow">
-Chiclana de la Frontera · Cádiz
-</div>
-
-<h1>
-Tu rincón en el corazón de Chiclana.
-</h1>
-
-<p class="hero-subtitle">
-
-Un apartamento acogedor para disfrutar de Chiclana,
-La Barrosa y la costa gaditana con la comodidad de sentirte como en casa.
-
-</p>
-
-
-<div class="hero-buttons">
-
-<a
-href="#reservas"
-class="btn btn-light"
->
-Ver disponibilidad →
-</a>
-
-<a
-href="#galeria"
-class="btn btn-outline"
->
-Ver apartamento
-</a>
-
-</div>
-
-</div>
-
-
-
-<!-- TARJETA -->
-
-<div class="hero-card">
-
-
-<div class="hero-card-image">
-
-<img
-src="IMG-20260530-WA0016.jpg"
-alt="Apartamento Chiclanacentrostay"
->
-
-</div>
-
-
-<h2>
-Chiclanacentrostay
-</h2>
-
-<p>
-Tu alojamiento en el centro de Chiclana.
-</p>
-
-
-<div class="quick-info">
-
-<div>
-
-<strong>
-👨‍👩‍👧‍👦 4 huéspedes
-</strong>
-
-<span>
-Capacidad máxima
-</span>
-
-</div>
-
-
-<div>
-
-<strong>
-🛏️ 2 dormitorios
-</strong>
-
-<span>
-Para descansar
-</span>
-
-</div>
-
-
-<div>
-
-<strong>
-📶 WiFi
-</strong>
-
-<span>
-Incluido
-</span>
-
-</div>
-
-
-<div>
-
-<strong>
-❄️ Aire acondicionado
-</strong>
-
-<span>
-Incluido
-</span>
-
-</div>
-
-</div>
-
-
-<a
-href="#reservas"
-class="btn btn-dark"
-style="width:100%"
->
-Consultar disponibilidad
-</a>
-
-</div>
-
-
-</div>
 
 </header>
 
 
+<!-- =========================
+     HERO
+========================= -->
 
-<main>
+<section class="hero">
 
+<div class="hero-content">
 
-<!-- =========================================================
-     INTRODUCCIÓN
-========================================================= -->
+<h1>
+Chiclanacentrostay
+</h1>
 
-<section
-id="apartamento"
-class="intro-section"
+<p>
+Tu rincón en el corazón de Chiclana
+</p>
+
+<a
+class="button"
+href="#reservar"
 >
-
-<div class="container">
-
-
-<div class="intro-grid">
-
-
-<div class="intro-text">
-
-<span class="eyebrow">
-El apartamento
-</span>
-
-<h2 class="section-title">
-Una casa para disfrutar de Cádiz.
-</h2>
-
-<p>
-
-Chiclanacentrostay nace con una idea sencilla:
-ofrecerte un lugar cómodo, bonito y tranquilo desde el que disfrutar
-de Chiclana de la Frontera.
-
-</p>
-
-<p>
-
-Está situado en un segundo piso con ascensor y cuenta con
-dos dormitorios, un baño, balcón y terraza transitable.
-Además, dispone de WiFi y aire acondicionado.
-
-</p>
-
-<p>
-
-Una opción perfecta para parejas, familias y grupos de hasta cuatro
-personas que quieran combinar el centro de Chiclana con las playas
-de la costa gaditana.
-
-</p>
-
-</div>
-
-
-
-<div class="intro-box">
-
-<div class="intro-box-number">
-02
-</div>
-
-<h3>
-Dormitorios para descansar
-</h3>
-
-<p>
-
-Un espacio pensado para que después de un día de playa,
-paseos y gastronomía gaditana puedas volver a casa y descansar.
-
-</p>
-
-</div>
-
-
-</div>
+Comprobar disponibilidad
+</a>
 
 </div>
 
 </section>
 
 
+<!-- =========================
+     APARTAMENTO
+========================= -->
 
-<!-- =========================================================
-     CARACTERÍSTICAS
-========================================================= -->
+<section id="apartamento">
 
-<section class="features-section">
+<h2 class="section-title">
+Tu apartamento en Chiclana
+</h2>
 
-<div class="container">
+<div class="intro">
+
+<p>
+
+Disfruta de una estancia cómoda y tranquila
+en pleno centro de Chiclana de la Frontera.
+
+Chiclanacentrostay es un apartamento
+para hasta 4 personas, ideal para disfrutar
+del verano gaditano, la gastronomía
+y las playas de Cádiz.
+
+</p>
+
+
+<div class="info">
+
+<div>
+<strong>👨‍👩‍👧‍👦 Capacidad</strong><br>
+Hasta 4 personas
+</div>
+
+<div>
+<strong>🛏️ Dormitorios</strong><br>
+2 dormitorios
+</div>
+
+<div>
+<strong>🚿 Baño</strong><br>
+1 baño
+</div>
+
+<div>
+<strong>🏢 Planta</strong><br>
+Segundo con ascensor
+</div>
+
+<div>
+<strong>🌿 Exterior</strong><br>
+Balcón y terraza transitable
+</div>
+
+<div>
+<strong>📶 WiFi</strong><br>
+Incluido
+</div>
+
+<div>
+<strong>❄️ Aire acondicionado</strong><br>
+Incluido
+</div>
+
+<div>
+<strong>🚗 Aparcamiento</strong><br>
+Fácil aparcamiento en los alrededores
+</div>
+
+</div>
+
+</div>
+
 
 <div class="features">
-
 
 <div class="feature">
 
@@ -1552,7 +887,8 @@ Pleno centro
 </h3>
 
 <p>
-Comercios, restaurantes y servicios cerca.
+Restaurantes, comercios y servicios
+a pocos pasos.
 </p>
 
 </div>
@@ -1569,7 +905,8 @@ La Barrosa
 </h3>
 
 <p>
-Una de las playas más conocidas de Cádiz.
+Disfruta de una de las playas
+más conocidas de Cádiz.
 </p>
 
 </div>
@@ -1578,15 +915,16 @@ Una de las playas más conocidas de Cádiz.
 <div class="feature">
 
 <div class="feature-icon">
-🌿
+🍴
 </div>
 
 <h3>
-Balcón + terraza
+Gastronomía
 </h3>
 
 <p>
-Disfruta también del exterior.
+Descubre la gastronomía de
+Chiclana y Cádiz.
 </p>
 
 </div>
@@ -1595,19 +933,17 @@ Disfruta también del exterior.
 <div class="feature">
 
 <div class="feature-icon">
-🚗
+☀️
 </div>
 
 <h3>
-Aparcamiento fácil
+Verano
 </h3>
 
 <p>
-Fácil aparcamiento en los alrededores.
+El punto de partida perfecto
+para tus vacaciones.
 </p>
-
-</div>
-
 
 </div>
 
@@ -1616,326 +952,135 @@ Fácil aparcamiento en los alrededores.
 </section>
 
 
-
-<!-- =========================================================
+<!-- =========================
      GALERÍA
-========================================================= -->
+========================= -->
 
-<section
-id="galeria"
-class="gallery-section"
->
-
-<div class="container">
-
-
-<div class="gallery-header">
-
-<div>
-
-<span class="eyebrow">
-El apartamento
-</span>
+<section id="galeria">
 
 <h2 class="section-title">
-Un vistazo a tu próxima estancia.
+Galería
 </h2>
 
-</div>
-
-<p class="section-intro">
-
-Descubre algunos de los espacios de
-Chiclanacentrostay antes de llegar.
-
-</p>
-
-</div>
-
-
-
-<div class="gallery-grid">
-
-
-<div class="gallery-item g1">
+<div class="gallery">
 
 <img
 src="20240811_204447.jpg"
 alt="Chiclanacentrostay"
 >
 
-</div>
-
-
-<div class="gallery-item g2">
-
 <img
 src="IMG-20260530-WA0003.jpg"
-alt="Interior del apartamento"
+alt="Salón del apartamento"
 >
-
-</div>
-
-
-<div class="gallery-item g3">
 
 <img
 src="IMG-20260530-WA0005.jpg"
-alt="Salón"
+alt="Apartamento"
 >
-
-</div>
-
-
-<div class="gallery-item g4">
 
 <img
 src="IMG-20260530-WA0009.jpg"
-alt="Dormitorio"
->
-
-</div>
-
-
-<div class="gallery-item g5">
-
-<img
-src="IMG-20260530-WA0010.jpg"
 alt="Interior"
 >
 
-</div>
-
-
-<div class="gallery-item g6">
+<img
+src="IMG-20260530-WA0010.jpg"
+alt="Dormitorio"
+>
 
 <img
 src="IMG-20260530-WA0013.jpg"
 alt="Apartamento"
 >
 
-</div>
-
-
-<div class="gallery-item g7">
-
 <img
 src="IMG-20260530-WA0016.jpg"
-alt="Atardecer en Chiclana"
+alt="Apartamento"
 >
-
-</div>
-
-
-</div>
 
 </div>
 
 </section>
 
 
+<!-- =========================
+     PRECIOS
+========================= -->
 
-<!-- =========================================================
-     LA BARROSA / DESTINO
-========================================================= -->
-
-<section
-id="destino"
-class="destination"
->
-
-<div class="container">
-
-
-<div class="destination-grid">
-
-
-<div class="destination-photo">
-
-<img
-src="IMG-20260530-WA0016.jpg"
-alt="La Barrosa y costa de Chiclana"
->
-
-</div>
-
-
-
-<div class="destination-copy">
-
-<span class="eyebrow">
-Chiclana · Cádiz
-</span>
+<section id="precios">
 
 <h2 class="section-title">
-Mucho más que un apartamento.
+Precios de verano 2027
 </h2>
 
-<p>
-
-La magia de alojarte en Chiclana está en poder combinar
-la vida del centro con la naturaleza y las playas de la costa.
-
-</p>
-
-<p>
-
-La Barrosa, Sancti Petri, Cádiz, Conil o Vejer son algunos de los
-lugares que puedes descubrir durante tu estancia.
-
-</p>
+<div class="prices">
 
 
-<ul class="destination-list">
-
-<li>
-
-<span>🏖️</span>
-
-La playa de La Barrosa
-
-</li>
-
-
-<li>
-
-<span>🌅</span>
-
-Atardeceres junto al Atlántico
-
-</li>
-
-
-<li>
-
-<span>🍤</span>
-
-Gastronomía gaditana
-
-</li>
-
-
-<li>
-
-<span>🏘️</span>
-
-Pueblos y rincones de Cádiz
-
-</li>
-
-
-</ul>
-
-</div>
-
-
-</div>
-
-</div>
-
-</section>
-
-
-
-<!-- =========================================================
-     DETALLES
-========================================================= -->
-
-<section>
-
-<div class="container">
-
-
-<div class="details">
-
-
-<div class="details-card">
+<div class="price-card">
 
 <h3>
-Todo preparado para tu estancia.
+1–17 julio
 </h3>
 
-<p>
-Estas son algunas de las comodidades que encontrarás
-en Chiclanacentrostay.
-</p>
-
-
-<div class="details-list">
-
-<div>
-👨‍👩‍👧‍👦 Hasta 4 personas
+<div class="price">
+140 €
 </div>
-
-<div>
-🛏️ 2 dormitorios
-</div>
-
-<div>
-🚿 1 baño
-</div>
-
-<div>
-🏢 Segundo con ascensor
-</div>
-
-<div>
-🌿 Balcón
-</div>
-
-<div>
-☀️ Terraza transitable
-</div>
-
-<div>
-📶 WiFi
-</div>
-
-<div>
-❄️ Aire acondicionado
-</div>
-
-</div>
-
-</div>
-
-
-
-<div class="details-text">
-
-<span class="eyebrow">
-Tu estancia
-</span>
-
-<h2 class="section-title">
-Cómodo, práctico y pensado para disfrutar.
-</h2>
 
 <p>
-
-Queremos que tu estancia sea sencilla desde el primer momento.
-Por eso encontrarás un alojamiento pensado para vacaciones,
-escapadas y estancias de verano.
-
+por noche
 </p>
-
-<p>
-
-Además, no necesitas disponer de parking privado:
-existe facilidad de aparcamiento en la zona de los alrededores.
-
-</p>
-
-<a
-href="#reservas"
-class="btn btn-dark"
-style="margin-top:10px"
->
-Consultar fechas
-</a>
 
 </div>
 
+
+<div class="price-card">
+
+<h3>
+18–30 julio
+</h3>
+
+<div class="price">
+200 €
+</div>
+
+<p>
+por noche
+</p>
+
+</div>
+
+
+<div class="price-card">
+
+<h3>
+5–31 agosto
+</h3>
+
+<div class="price">
+200 €
+</div>
+
+<p>
+por noche
+</p>
+
+</div>
+
+
+<div class="price-card">
+
+<h3>
+🌑 Pack Eclipse
+</h3>
+
+<div class="price">
+9.000 €
+</div>
+
+<p>
+31 julio – 5 agosto
+</p>
 
 </div>
 
@@ -1944,79 +1089,757 @@ Consultar fechas
 </section>
 
 
-
-<!-- =========================================================
-     RESERVAS
-========================================================= -->
+<!-- =========================
+     ECLIPSE
+========================= -->
 
 <section
-id="reservas"
-class="booking-section"
+id="eclipse"
+class="eclipse"
 >
 
-<div class="container">
-
-
-<div class="booking-box">
-
-
-<div class="booking-copy">
-
-<span class="eyebrow">
-Reservas
-</span>
+<div class="eclipse-box">
 
 <h2>
-Empieza a preparar tu estancia.
+🌑 Eclipse Solar 2027
 </h2>
 
-<p>
+<p style="font-size:21px">
 
-Consulta disponibilidad para tus fechas y ponte en contacto
-directamente con nosotros.
-
-</p>
-
-<p>
-
-Para solicitar una reserva puedes escribirnos directamente
-por correo electrónico.
+<strong>
+Una experiencia extraordinaria
+en Chiclana
+</strong>
 
 </p>
 
-<div class="booking-email">
+<br>
 
-📧 pisoeldragochiclana@gmail.com
+<p>
+
+El <strong>2 de agosto de 2027</strong>
+tendrá lugar un eclipse solar total
+visible desde España.
+
+</p>
+
+
+<div class="eclipse-pack">
+
+<p>
+<strong>
+PACK ECLIPSE 2027
+</strong>
+</p>
+
+<p style="margin-top:10px">
+
+📅 Entrada:
+<strong>31 de julio de 2027</strong>
+
+<br>
+
+📅 Salida:
+<strong>5 de agosto de 2027</strong>
+
+<br>
+
+🌙 <strong>5 noches</strong>
+
+</p>
+
+
+<div class="eclipse-pack-price">
+9.000 €
+</div>
+
+
+<p>
+
+<strong>
+Precio cerrado del pack completo
+</strong>
+
+</p>
 
 </div>
 
-</div>
-
-
-
-<div class="booking-action">
-
-<h3>
-¿Quieres reservar?
-</h3>
 
 <p>
 
-Indícanos las fechas de entrada y salida,
-el número de huéspedes y te responderemos con la disponibilidad.
+El pack incluye especialmente las noches
+del <strong>1, 2 y 3 de agosto</strong>.
 
 </p>
+
+<p style="margin-top:12px">
+
+🌑 La noche del
+<strong>2 de agosto</strong>
+tendrá especial relevancia por el
+eclipse solar total.
+
+</p>
+
+<br>
 
 
 <a
-class="btn btn-light"
-href="mailto:pisoeldragochiclana@gmail.com?subject=Reserva%20Chiclanacentrostay"
+class="button"
+href="#reservar"
 >
-Solicitar reserva
+
+Reservar Pack Eclipse
+
 </a>
 
 </div>
 
+</section>
+
+
+<!-- =========================
+     RESERVA
+========================= -->
+
+<section id="reservar">
+
+<h2 class="section-title">
+🔎 Reservar alojamiento
+</h2>
+
+
+<div class="booking">
+
+<p style="text-align:center">
+
+Selecciona tus fechas y el número
+de huéspedes.
+
+<br>
+
+<strong>
+Estancia mínima: 5 noches.
+</strong>
+
+</p>
+
+
+<div class="booking-form">
+
+
+<div class="form-group">
+
+<label for="entrada">
+Entrada
+</label>
+
+<input
+type="date"
+id="entrada"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="salida">
+Salida
+</label>
+
+<input
+type="date"
+id="salida"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="huespedes">
+Huéspedes
+</label>
+
+<select id="huespedes">
+
+<option value="1">
+1 huésped
+</option>
+
+<option value="2">
+2 huéspedes
+</option>
+
+<option value="3">
+3 huéspedes
+</option>
+
+<option value="4" selected>
+4 huéspedes
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label>
+&nbsp;
+</label>
+
+<button
+class="button"
+onclick="calcularReserva()"
+>
+
+Comprobar precio
+
+</button>
+
+</div>
+
+</div>
+
+
+<!-- RESULTADO -->
+
+<div
+id="resultado"
+class="result"
+>
+
+<h3>
+📋 Resumen de tu estancia
+</h3>
+
+<p id="mensaje"></p>
+
+<p id="detalleNoches"></p>
+
+<div
+id="total"
+class="total"
+>
+</div>
+
+</div>
+
+
+<!-- DATOS HUÉSPED -->
+
+<div
+id="guestData"
+class="guest-data"
+>
+
+<h3>
+👤 Datos del huésped principal
+</h3>
+
+
+<div class="booking-form">
+
+
+<div class="form-group">
+
+<label for="nombre">
+Nombre *
+</label>
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="apellidos">
+Apellidos *
+</label>
+
+<input
+type="text"
+id="apellidos"
+placeholder="Apellidos"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="email">
+Email *
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="tu@email.com"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="telefono">
+Teléfono *
+</label>
+
+<input
+type="tel"
+id="telefono"
+placeholder="+34"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="documento">
+Tipo de documento *
+</label>
+
+<select id="documento">
+
+<option value="">
+Seleccionar
+</option>
+
+<option>
+DNI
+</option>
+
+<option>
+NIE
+</option>
+
+<option>
+Pasaporte
+</option>
+
+</select>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="numeroDocumento">
+Número de documento *
+</label>
+
+<input
+type="text"
+id="numeroDocumento"
+placeholder="Número de documento"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="nacionalidad">
+Nacionalidad *
+</label>
+
+<input
+type="text"
+id="nacionalidad"
+placeholder="Nacionalidad"
+>
+
+</div>
+
+
+<div class="form-group">
+
+<label for="fechaNacimiento">
+Fecha de nacimiento *
+</label>
+
+<input
+type="date"
+id="fechaNacimiento"
+>
+
+</div>
+
+
+<div class="form-group full">
+
+<label for="observaciones">
+Observaciones
+</label>
+
+<textarea
+id="observaciones"
+placeholder="¿Quieres indicarnos algo?"
+></textarea>
+
+</div>
+
+</div>
+
+
+<!-- CONDICIONES -->
+
+<div
+id="conditions"
+class="conditions"
+>
+
+<h3>
+📄 Condiciones de reserva
+</h3>
+
+
+<div class="contract">
+
+
+<h4>
+CONTRATO BÁSICO DE ALOJAMIENTO
+</h4>
+
+<br>
+
+
+<p>
+<strong>1. Objeto</strong>
+</p>
+
+<p>
+
+La reserva corresponde al alojamiento
+Chiclanacentrostay, situado en Chiclana
+de la Frontera, para las fechas y número
+de huéspedes indicados durante el proceso
+de reserva.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>2. Precio y pago</strong>
+</p>
+
+<p>
+
+La reserva requiere el pago del
+<strong>100 % del importe total</strong>
+para quedar confirmada.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>3. Ocupación</strong>
+</p>
+
+<p>
+
+La capacidad máxima del alojamiento
+es de 4 personas.
+
+El huésped se compromete a respetar
+el número de personas indicado
+en la reserva.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>4. Estancia mínima</strong>
+</p>
+
+<p>
+
+La estancia mínima es de
+<strong>5 noches</strong>.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>5. Pack Eclipse 2027</strong>
+</p>
+
+<p>
+
+Las fechas comprendidas entre el
+<strong>31 de julio y el 5 de agosto
+de 2027</strong> constituyen un
+<strong>pack cerrado especial</strong>
+con un precio total de
+<strong>9.000 €</strong>.
+
+</p>
+
+<p>
+
+El pack comprende cinco noches:
+31 de julio, 1, 2, 3 y 4 de agosto,
+con salida el 5 de agosto.
+
+</p>
+
+<p>
+
+La reserva de cualquiera de las noches
+del 1, 2 o 3 de agosto requiere la
+contratación del pack completo.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>6. Cancelación</strong>
+</p>
+
+<p>
+
+El huésped podrá cancelar la reserva
+con derecho a la devolución del
+<strong>100 % del importe abonado</strong>
+si comunica la cancelación con
+<strong>7 días naturales o más</strong>
+de antelación respecto a la fecha
+de entrada.
+
+</p>
+
+<p>
+
+Si la cancelación se realiza cuando
+falten <strong>menos de 7 días naturales</strong>
+para la entrada, no se realizará
+devolución del importe abonado.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>7. Normas de alojamiento</strong>
+</p>
+
+<p>
+
+El huésped deberá utilizar la vivienda
+de forma responsable y respetuosa.
+
+No están permitidas fiestas,
+eventos o actividades que puedan
+causar molestias a los vecinos.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>8. Daños</strong>
+</p>
+
+<p>
+
+El huésped responderá de los daños
+ocasionados en el alojamiento por él
+o por las personas que formen parte
+de su reserva, conforme a la normativa
+aplicable.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>9. Datos personales</strong>
+</p>
+
+<p>
+
+Los datos personales facilitados serán
+tratados para gestionar la reserva,
+formalizar el alojamiento y cumplir
+las obligaciones legales aplicables.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>10. Registro de viajeros</strong>
+</p>
+
+<p>
+
+El huésped acepta facilitar los datos
+necesarios para el cumplimiento de las
+obligaciones legales de registro
+de viajeros.
+
+</p>
+
+<br>
+
+
+<p>
+<strong>11. Aceptación</strong>
+</p>
+
+<p>
+
+La aceptación electrónica de estas
+condiciones implica la conformidad
+del huésped con las condiciones
+de la reserva.
+
+</p>
+
+</div>
+
+
+<!-- CHECKBOX -->
+
+<div class="checkbox">
+
+<input
+type="checkbox"
+id="aceptoContrato"
+>
+
+<label for="aceptoContrato">
+
+He leído y acepto las
+<strong>
+condiciones de reserva y el contrato
+de alojamiento.
+</strong>
+
+</label>
+
+</div>
+
+
+<div class="checkbox">
+
+<input
+type="checkbox"
+id="aceptoCancelacion"
+>
+
+<label for="aceptoCancelacion">
+
+He leído y acepto la
+<strong>
+política de cancelación.
+</strong>
+
+</label>
+
+</div>
+
+
+<div class="checkbox">
+
+<input
+type="checkbox"
+id="aceptoDatos"
+>
+
+<label for="aceptoDatos">
+
+Acepto el tratamiento de mis datos
+para gestionar la reserva y cumplir
+las obligaciones legales aplicables.
+
+</label>
+
+</div>
+
+
+<!-- PAGO -->
+
+<div
+id="payment"
+class="payment"
+>
+
+<div class="card-icon">
+💳
+</div>
+
+
+<h3>
+Pago del 100 % para confirmar
+</h3>
+
+
+<p>
+
+Para confirmar definitivamente
+tu reserva será necesario abonar
+el <strong>100 % del importe</strong>.
+
+</p>
+
+
+<div
+id="paymentTotal"
+class="total"
+>
+</div>
+
+
+<button
+class="button pay-button"
+onclick="iniciarPago()"
+>
+
+💳 Pagar y confirmar reserva
+
+</button>
+
+
+<p
+style="
+font-size:13px;
+color:#777;
+margin-top:15px;
+"
+>
+
+Pago seguro mediante pasarela
+de pago online.
+
+</p>
+
+</div>
 
 </div>
 
@@ -2025,178 +1848,784 @@ Solicitar reserva
 </section>
 
 
-</main>
-
-
-
-<!-- =========================================================
+<!-- =========================
      FOOTER
-========================================================= -->
+========================= -->
 
 <footer>
 
-<div class="container footer-inner">
-
-
-<div>
-
-<div class="footer-logo">
+<strong>
 Chiclanacentrostay
-</div>
+</strong>
 
-<div class="footer-contact">
+<p style="margin-top:10px">
 
-📧 pisoeldragochiclana@gmail.com
+Tu alojamiento en el centro
+de Chiclana de la Frontera
 
-</div>
+</p>
 
-</div>
+<p style="margin-top:15px">
 
+📧
+pisoeldragochiclana@gmail.com
 
-<div class="footer-right">
+</p>
 
-© 2027 Chiclanacentrostay · Chiclana de la Frontera · Cádiz
+<p
+style="
+margin-top:20px;
+font-size:14px;
+"
+>
 
-</div>
+© 2027 Chiclanacentrostay
+· Chiclana de la Frontera · Cádiz
 
-
-</div>
+</p>
 
 </footer>
 
 
-
-<!-- =========================================================
-     LIGHTBOX
-========================================================= -->
-
-<div
-class="lightbox"
-id="lightbox"
->
-
-<div
-class="lightbox-close"
-id="lightboxClose"
->
-×
-</div>
-
-<img
-id="lightboxImage"
-src=""
-alt=""
->
-
-</div>
-
-
-
 <script>
 
-/* =========================================================
-   NAVBAR AL HACER SCROLL
-========================================================= */
+/* =========================================
+   CONFIGURACIÓN
+========================================= */
 
-const navbar =
-document.getElementById("navbar");
+const EMAIL_RESERVAS =
+"pisoeldragochiclana@gmail.com";
 
-window.addEventListener(
-"scroll",
-function(){
 
-if(window.scrollY > 50){
+/* =========================================
+   FECHA MÍNIMA
+========================================= */
 
-navbar.classList.add("scrolled");
+const hoy = new Date();
 
-}else{
+const hoyISO =
+hoy.toISOString().split("T")[0];
 
-navbar.classList.remove("scrolled");
+document.getElementById("entrada").min =
+hoyISO;
+
+document.getElementById("salida").min =
+hoyISO;
+
+
+/* =========================================
+   FUNCIÓN AUXILIAR
+========================================= */
+
+function mismoDia(fecha, año, mes, dia){
+
+    return (
+        fecha.getFullYear() === año &&
+        fecha.getMonth()+1 === mes &&
+        fecha.getDate() === dia
+    );
+
+}
+
+
+/* =========================================
+   COMPROBAR SI UNA RESERVA INCLUYE
+   LAS FECHAS DEL ECLIPSE
+========================================= */
+
+function incluyeEclipse(
+    fechaEntrada,
+    fechaSalida
+){
+
+    const eclipseInicio =
+    new Date("2027-08-01T12:00:00");
+
+    const eclipseFin =
+    new Date("2027-08-04T12:00:00");
+
+    return (
+        fechaEntrada < eclipseFin &&
+        fechaSalida > eclipseInicio
+    );
 
 }
 
-});
+
+/* =========================================
+   CALCULAR RESERVA
+========================================= */
+
+function calcularReserva(){
+
+    const entrada =
+    document.getElementById("entrada").value;
+
+    const salida =
+    document.getElementById("salida").value;
+
+    const huespedes =
+    document.getElementById("huespedes").value;
 
 
-/* =========================================================
-   GALERÍA LIGHTBOX
-========================================================= */
+    const resultado =
+    document.getElementById("resultado");
 
-const galleryImages =
-document.querySelectorAll(".gallery-item img");
+    const mensaje =
+    document.getElementById("mensaje");
 
-const lightbox =
-document.getElementById("lightbox");
+    const detalleNoches =
+    document.getElementById("detalleNoches");
 
-const lightboxImage =
-document.getElementById("lightboxImage");
+    const total =
+    document.getElementById("total");
 
-const lightboxClose =
-document.getElementById("lightboxClose");
+    const guestData =
+    document.getElementById("guestData");
+
+    const conditions =
+    document.getElementById("conditions");
+
+    const payment =
+    document.getElementById("payment");
 
 
-galleryImages.forEach(function(img){
+    resultado.style.display="block";
 
-img.parentElement.addEventListener(
-"click",
-function(){
+    guestData.style.display="none";
 
-lightboxImage.src =
-img.src;
+    conditions.style.display="none";
 
-lightboxImage.alt =
-img.alt;
+    payment.style.display="none";
 
-lightbox.classList.add("open");
+
+    /* FECHAS */
+
+    if(!entrada || !salida){
+
+        mensaje.innerHTML =
+        "⚠️ Selecciona una fecha de entrada y una fecha de salida.";
+
+        detalleNoches.innerHTML="";
+
+        total.innerHTML="";
+
+        return;
+
+    }
+
+
+    const fechaEntrada =
+    new Date(entrada+"T12:00:00");
+
+    const fechaSalida =
+    new Date(salida+"T12:00:00");
+
+
+    /* FECHA INCORRECTA */
+
+    if(fechaSalida <= fechaEntrada){
+
+        mensaje.innerHTML =
+        "⚠️ La fecha de salida debe ser posterior a la entrada.";
+
+        detalleNoches.innerHTML="";
+
+        total.innerHTML="";
+
+        return;
+
+    }
+
+
+    /* NÚMERO DE NOCHES */
+
+    const noches =
+    Math.round(
+        (fechaSalida-fechaEntrada)
+        /(1000*60*60*24)
+    );
+
+
+    /* =========================================
+       PACK ECLIPSE
+    ========================================= */
+
+    const packEntrada =
+    new Date("2027-07-31T12:00:00");
+
+    const packSalida =
+    new Date("2027-08-05T12:00:00");
+
+
+    const esPackEclipse =
+
+    (
+        fechaEntrada.getTime() ===
+        packEntrada.getTime()
+        &&
+        fechaSalida.getTime() ===
+        packSalida.getTime()
+    );
+
+
+    /* =========================================
+       SI INCLUYE ALGUNA NOCHE DEL ECLIPSE
+       PERO NO ES EL PACK COMPLETO
+    ========================================= */
+
+    if(incluyeEclipse(fechaEntrada,fechaSalida)
+       &&
+       !esPackEclipse
+    ){
+
+        mensaje.innerHTML =
+
+        "🌑 <strong>Fechas especiales del Eclipse 2027</strong>";
+
+        detalleNoches.innerHTML =
+
+        "Las noches del 1, 2 y 3 de agosto forman parte del Pack Eclipse 2027.";
+
+        total.innerHTML =
+
+        "<div class='special-result'>" +
+
+        "<div>🌑 PACK ECLIPSE 2027</div>" +
+
+        "<div class='price-special'>9.000 €</div>" +
+
+        "<div>31 julio → 5 agosto 2027</div>" +
+
+        "<br>" +
+
+        "<div style='font-size:14px'>" +
+
+        "Para reservar cualquiera de las noches " +
+        "del eclipse debes seleccionar el pack completo." +
+
+        "</div>" +
+
+        "</div>";
+
+
+        guestData.style.display="none";
+
+        conditions.style.display="none";
+
+        payment.style.display="none";
+
+
+        return;
+
+    }
+
+
+    /* =========================================
+       PACK ECLIPSE COMPLETO
+    ========================================= */
+
+    if(esPackEclipse){
+
+        const precio = 9000;
+
+
+        mensaje.innerHTML =
+
+        "🌑 <strong>PACK ECLIPSE 2027</strong>";
+
+        detalleNoches.innerHTML =
+
+        "31 de julio → 5 de agosto · 5 noches · "+
+        huespedes+
+        " huésped(es).";
+
+
+        total.innerHTML =
+
+        "<div class='special-result'>" +
+
+        "<div>🌑 PACK ECLIPSE 2027</div>" +
+
+        "<div class='price-special'>9.000 €</div>" +
+
+        "<div>Precio cerrado del pack</div>" +
+
+        "<p style='margin-top:15px'>" +
+
+        "Incluye las noches del 1, 2 y 3 de agosto. " +
+
+        "La noche del 2 de agosto coincide con el " +
+
+        "eclipse solar total." +
+
+        "</p>" +
+
+        "</div>";
+
+
+        guestData.style.display="block";
+
+        conditions.style.display="block";
+
+        payment.style.display="block";
+
+
+        document.getElementById("paymentTotal").innerHTML =
+
+        "9.000 €";
+
+
+        window.reserva = {
+
+            entrada:entrada,
+
+            salida:salida,
+
+            noches:noches,
+
+            huespedes:huespedes,
+
+            precio:9000,
+
+            eclipse:true,
+
+            pack:"Eclipse 2027"
+
+        };
+
+
+        return;
+
+    }
+
+
+    /* =========================================
+       MÍNIMO 5 NOCHES
+    ========================================= */
+
+    if(noches < 5){
+
+        mensaje.innerHTML =
+
+        "⚠️ La estancia mínima es de <strong>5 noches</strong>.";
+
+        detalleNoches.innerHTML =
+
+        "Has seleccionado "+
+        noches+
+        " noche(s).";
+
+        total.innerHTML="";
+
+        return;
+
+    }
+
+
+    /* =========================================
+       CÁLCULO NORMAL
+    ========================================= */
+
+    let precio = 0;
+
+
+    for(let i=0;i<noches;i++){
+
+        let fecha =
+        new Date(fechaEntrada);
+
+        fecha.setDate(
+            fecha.getDate()+i
+        );
+
+
+        let año =
+        fecha.getFullYear();
+
+        let mes =
+        fecha.getMonth()+1;
+
+        let dia =
+        fecha.getDate();
+
+
+        /* JULIO 1-17 */
+
+        if(
+
+            año === 2027 &&
+
+            mes === 7 &&
+
+            dia >= 1 &&
+
+            dia <= 17
+
+        ){
+
+            precio += 140;
+
+        }
+
+
+        /* JULIO 18-31 */
+
+        else if(
+
+            año === 2027 &&
+
+            mes === 7 &&
+
+            dia >= 18
+
+        ){
+
+            precio += 200;
+
+        }
+
+
+        /* AGOSTO */
+
+        else if(
+
+            año === 2027 &&
+
+            mes === 8
+
+        ){
+
+            precio += 200;
+
+        }
+
+
+        /* RESTO DE FECHAS */
+
+        else{
+
+            precio += 200;
+
+        }
+
+    }
+
+
+    /* =========================================
+       MOSTRAR RESULTADO NORMAL
+    ========================================= */
+
+    mensaje.innerHTML =
+
+    "✅ Fechas seleccionadas para "+
+    huespedes+
+    " huésped(es).";
+
+
+    detalleNoches.innerHTML =
+
+    "<strong>"+
+    noches+
+    "</strong> noche(s).";
+
+
+    total.innerHTML =
+
+    "TOTAL: "+
+    precio.toLocaleString("es-ES")+
+    " €";
+
+
+    guestData.style.display="block";
+
+    conditions.style.display="block";
+
+    payment.style.display="block";
+
+
+    document.getElementById("paymentTotal").innerHTML =
+
+    precio.toLocaleString("es-ES")+
+    " €";
+
+
+    window.reserva = {
+
+        entrada:entrada,
+
+        salida:salida,
+
+        noches:noches,
+
+        huespedes:huespedes,
+
+        precio:precio,
+
+        eclipse:false,
+
+        pack:null
+
+    };
 
 }
+
+
+/* =========================================
+   INICIAR PAGO
+========================================= */
+
+function iniciarPago(){
+
+    if(!window.reserva){
+
+        alert(
+        "Primero debes comprobar las fechas de tu reserva."
+        );
+
+        return;
+
+    }
+
+
+    const nombre =
+    document.getElementById("nombre").value.trim();
+
+    const apellidos =
+    document.getElementById("apellidos").value.trim();
+
+    const email =
+    document.getElementById("email").value.trim();
+
+    const telefono =
+    document.getElementById("telefono").value.trim();
+
+    const documento =
+    document.getElementById("documento").value;
+
+    const numeroDocumento =
+    document.getElementById("numeroDocumento").value.trim();
+
+    const nacionalidad =
+    document.getElementById("nacionalidad").value.trim();
+
+    const fechaNacimiento =
+    document.getElementById("fechaNacimiento").value;
+
+
+    const contrato =
+    document.getElementById("aceptoContrato").checked;
+
+    const cancelacion =
+    document.getElementById("aceptoCancelacion").checked;
+
+    const datos =
+    document.getElementById("aceptoDatos").checked;
+
+
+    /* COMPROBAR DATOS */
+
+    if(
+
+        !nombre ||
+
+        !apellidos ||
+
+        !email ||
+
+        !telefono ||
+
+        !documento ||
+
+        !numeroDocumento ||
+
+        !nacionalidad ||
+
+        !fechaNacimiento
+
+    ){
+
+        alert(
+
+        "Por favor, completa todos los datos obligatorios del huésped."
+
+        );
+
+        return;
+
+    }
+
+
+    /* COMPROBAR CONDICIONES */
+
+    if(
+
+        !contrato ||
+
+        !cancelacion ||
+
+        !datos
+
+    ){
+
+        alert(
+
+        "Debes aceptar las condiciones de reserva, la política de cancelación y el tratamiento de datos."
+
+        );
+
+        return;
+
+    }
+
+
+    const r =
+    window.reserva;
+
+
+    /* =========================================
+       PREPARAR CORREO
+    ========================================= */
+
+    let asunto =
+    "Reserva Chiclanacentrostay";
+
+
+    if(r.eclipse){
+
+        asunto =
+        "RESERVA PACK ECLIPSE 2027 - 9.000 €";
+
+    }
+
+
+    const cuerpo =
+
+    "SOLICITUD DE RESERVA CHICLANACENTROSTAY"+
+    "\n\n"+
+
+    "DATOS DEL HUÉSPED"+
+    "\n"+
+    "Nombre: "+
+    nombre+
+    " "+
+    apellidos+
+    "\n"+
+    "Email: "+
+    email+
+    "\n"+
+    "Teléfono: "+
+    telefono+
+    "\n"+
+    "Documento: "+
+    documento+
+    " "+
+    numeroDocumento+
+    "\n"+
+    "Nacionalidad: "+
+    nacionalidad+
+    "\n"+
+    "Fecha de nacimiento: "+
+    fechaNacimiento+
+    "\n\n"+
+
+    "DATOS DE LA RESERVA"+
+    "\n"+
+    "Entrada: "+
+    r.entrada+
+    "\n"+
+    "Salida: "+
+    r.salida+
+    "\n"+
+    "Noches: "+
+    r.noches+
+    "\n"+
+    "Huéspedes: "+
+    r.huespedes+
+    "\n"+
+    "Precio total: "+
+    r.precio+
+    " €"+
+    "\n"+
+
+    (
+        r.eclipse
+        ?
+        "Tipo: PACK ECLIPSE 2027"
+        :
+        "Tipo: Reserva normal"
+    )+
+
+    "\n\n"+
+
+    "CONDICIONES"+
+    "\n"+
+    "El huésped ha aceptado las condiciones de reserva."+
+    "\n"+
+    "Ha aceptado la política de cancelación."+
+    "\n"+
+    "Ha aceptado el tratamiento de datos.";
+
+
+    /*
+    =====================================================
+    PAGO REAL
+
+    ESTA PARTE SE CONECTARÁ A STRIPE CHECKOUT.
+
+    NO introducir claves secretas aquí.
+    =====================================================
+    */
+
+
+    const mailto =
+
+    "mailto:"+
+    EMAIL_RESERVAS+
+
+    "?subject="+
+
+    encodeURIComponent(asunto)+
+
+    "&body="+
+
+    encodeURIComponent(cuerpo);
+
+
+    /*
+    TEMPORALMENTE:
+
+    Se abre el correo para enviar la solicitud.
+
+    En el siguiente paso conectaremos
+    el botón directamente con Stripe.
+    */
+
+
+    window.location.href =
+    mailto;
+
+}
+
+
+/* =========================================
+   ACTUALIZAR SALIDA
+========================================= */
+
+document.getElementById("entrada")
+.addEventListener(
+    "change",
+    function(){
+
+        document.getElementById("salida").min =
+        this.value;
+
+    }
 );
-
-});
-
-
-function closeLightbox(){
-
-lightbox.classList.remove("open");
-
-lightboxImage.src = "";
-
-}
-
-
-lightboxClose.addEventListener(
-"click",
-closeLightbox
-);
-
-
-lightbox.addEventListener(
-"click",
-function(event){
-
-if(event.target === lightbox){
-
-closeLightbox();
-
-}
-
-});
-
-
-document.addEventListener(
-"keydown",
-function(event){
-
-if(event.key === "Escape"){
-
-closeLightbox();
-
-}
-
-});
 
 </script>
 
 
 </body>
+
 </html>
